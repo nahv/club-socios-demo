@@ -1,0 +1,1 @@
+import{J as e,et as t,tt as n}from"./C1usitPF.js";function r(r){let i=n(null),a=0;return{get resultado(){return e(i)},get datos(){return e(i)?.ok?e(i).datos:null},get falla(){return e(i)&&!e(i).ok?e(i):null},cargar:async function(e={}){let n=++a;e.silencioso||t(i,null);let o=await r();n===a&&t(i,o)}}}export{r as t};

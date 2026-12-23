@@ -1,0 +1,1 @@
+import{n as e}from"./CK6R8JQR.js";var t=e.demo;export{t};
