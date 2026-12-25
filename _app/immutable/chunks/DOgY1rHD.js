@@ -1,0 +1,1 @@
+var e=`club_sesion_v2`,t=/^\/(carnet|cuotas|comprobante|puerta|panel)(\/|$)/,n=()=>typeof localStorage<`u`&&localStorage.getItem(`club_sesion_v2`)!==null;export{t as n,n as r,e as t};
