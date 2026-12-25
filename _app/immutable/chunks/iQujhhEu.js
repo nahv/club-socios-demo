@@ -1,1 +1,0 @@
-var e=[`socio`,`porteria`,`tesoreria`,`comision`],t=`club_sesion_v1`,n=typeof window<`u`,r={actual(){if(!n)return null;let r=localStorage.getItem(t);return e.includes(r??``)?r:null},entrar(e){n&&localStorage.setItem(t,e)},salir(){n&&localStorage.removeItem(t)}};export{r as n,e as t};

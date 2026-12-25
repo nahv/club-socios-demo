@@ -1,0 +1,1 @@
+import{Y as e,nt as t,tt as n}from"./7ZV4KbwD.js";function r(r){let i=t(null),a=0;return{get resultado(){return e(i)},get datos(){return e(i)?.ok?e(i).datos:null},get falla(){return e(i)&&!e(i).ok?e(i):null},cargar:async function(e={}){let t=++a;e.silencioso||n(i,null);let o=await r();t===a&&n(i,o)}}}export{r as t};

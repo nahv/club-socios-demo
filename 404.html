@@ -9,17 +9,17 @@
 		<meta name="color-scheme" content="light dark" />
 		<meta name="theme-color" content="#007a33" media="(prefers-color-scheme: light)" />
 		<meta name="theme-color" content="#0e1512" media="(prefers-color-scheme: dark)" />
-		<link href="/club-socios-demo/_app/immutable/entry/start.DiLT-3f0.js" rel="modulepreload">
+		<link href="/club-socios-demo/_app/immutable/entry/start.Cy5T6TPZ.js" rel="modulepreload">
 		<link href="/club-socios-demo/_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
 		<link href="/club-socios-demo/_app/immutable/chunks/R788qrqa.js" rel="modulepreload">
-		<link href="/club-socios-demo/_app/immutable/chunks/D8Gua20e.js" rel="modulepreload">
-		<link href="/club-socios-demo/_app/immutable/chunks/BCV0C7vP.js" rel="modulepreload">
-		<link href="/club-socios-demo/_app/immutable/chunks/C1usitPF.js" rel="modulepreload">
-		<link href="/club-socios-demo/_app/immutable/chunks/O-c3SoZJ.js" rel="modulepreload">
-		<link href="/club-socios-demo/_app/immutable/entry/app.BLYkW1H3.js" rel="modulepreload">
-		<link href="/club-socios-demo/_app/immutable/nodes/0.CpDradNo.js" rel="modulepreload">
+		<link href="/club-socios-demo/_app/immutable/chunks/B9F_S3tF.js" rel="modulepreload">
+		<link href="/club-socios-demo/_app/immutable/chunks/Bt75dLHx.js" rel="modulepreload">
+		<link href="/club-socios-demo/_app/immutable/chunks/7ZV4KbwD.js" rel="modulepreload">
+		<link href="/club-socios-demo/_app/immutable/chunks/BVVRq56Z.js" rel="modulepreload">
+		<link href="/club-socios-demo/_app/immutable/entry/app.Bb3hecK0.js" rel="modulepreload">
+		<link href="/club-socios-demo/_app/immutable/nodes/0.DI3bejGk.js" rel="modulepreload">
 		<link href="/club-socios-demo/_app/immutable/chunks/BLXQ4ufn.js" rel="modulepreload">
-		<link href="/club-socios-demo/_app/immutable/chunks/0oHiInJ7.js" rel="modulepreload">
+		<link href="/club-socios-demo/_app/immutable/chunks/D_FIY4WE.js" rel="modulepreload">
 		
 		<link href="/club-socios-demo/_app/immutable/assets/0.B6fNR8XI.css" rel="stylesheet">
 	</head>
@@ -27,19 +27,31 @@
 		<div style="display: contents">
 			<script>
 				{
-					__sveltekit_snxdp5 = {
+					__sveltekit_1xiu7nj = {
 						base: "/club-socios-demo",
-						version: "1798018384836",
+						version: "1798203596754",
 						assets: "/club-socios-demo"
 					};
 
 					const element = document.currentScript.parentElement;
 
-					import("/club-socios-demo/_app/immutable/entry/start.DiLT-3f0.js").then(async (kit) => {
-						kit.init(__sveltekit_snxdp5);
-						const app = await import("/club-socios-demo/_app/immutable/entry/app.BLYkW1H3.js");
+					import("/club-socios-demo/_app/immutable/entry/start.Cy5T6TPZ.js").then(async (kit) => {
+						kit.init(__sveltekit_1xiu7nj);
+						const app = await import("/club-socios-demo/_app/immutable/entry/app.Bb3hecK0.js");
 						kit.start(app, element);
 					});
+
+					if ('serviceWorker' in navigator) {
+						const script_url = '/club-socios-demo/service-worker.js';
+						const policy = globalThis?.window?.trustedTypes?.createPolicy(
+							'sveltekit-trusted-url',
+							{ createScriptURL(url) { return url; } }
+						);
+						const sanitised = policy?.createScriptURL(script_url) ?? script_url;
+						addEventListener('load', function () {
+							navigator.serviceWorker.register(sanitised, { type: 'module' });
+						});
+					}
 				}
 			</script>
 		</div>

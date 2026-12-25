@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./B13THihQ.js","./BLXQ4ufn.js","./C1usitPF.js","../entry/payload.DSmR2FwN.js","./0oHiInJ7.js","./XMyRELaJ.js"])))=>i.map(i=>d[i]);
-import{t as e}from"./R788qrqa.js";var t=async()=>{let{mock:t,listo:n}=await e(async()=>{let{mock:e,listo:t}=await import(`./B13THihQ.js`).then(e=>e.r);return{mock:e,listo:t}},__vite__mapDeps([0,1,2,3,4,5]),import.meta.url);return await n,t.api},n=new Proxy({},{get:(e,n)=>async(...e)=>(await t())[n](...e)});export{n as t};
