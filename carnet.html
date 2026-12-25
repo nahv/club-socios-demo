@@ -9,6 +9,15 @@
 		<meta name="color-scheme" content="light dark" />
 		<meta name="theme-color" content="#007a33" media="(prefers-color-scheme: light)" />
 		<meta name="theme-color" content="#0e1512" media="(prefers-color-scheme: dark)" />
+		<script>
+			// Android ofrece instalar una sola vez, apenas carga la página. Se guarda
+			// para que cualquier pantalla pueda mostrar el botón después.
+			addEventListener('beforeinstallprompt', (e) => {
+				e.preventDefault();
+				window.__instalar = e;
+				dispatchEvent(new Event('club:instalable'));
+			});
+		</script>
 		<link href="./_app/immutable/entry/start.Cy5T6TPZ.js" rel="modulepreload">
 		<link href="./_app/immutable/entry/payload.DSmR2FwN.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/R788qrqa.js" rel="modulepreload">
@@ -16,19 +25,20 @@
 		<link href="./_app/immutable/chunks/Bt75dLHx.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/7ZV4KbwD.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/BVVRq56Z.js" rel="modulepreload">
-		<link href="./_app/immutable/entry/app.C6aqbQS3.js" rel="modulepreload">
+		<link href="./_app/immutable/entry/app.Be4V71WG.js" rel="modulepreload">
 		<link href="./_app/immutable/nodes/0.DDUN2P5O.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/BLXQ4ufn.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/D_FIY4WE.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/B347sAoA.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/DOgY1rHD.js" rel="modulepreload">
-		<link href="./_app/immutable/nodes/3.CH7JRbMp.js" rel="modulepreload">
+		<link href="./_app/immutable/nodes/3.7A68bRWX.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/C4n4DYlj.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/DDyaLITH.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/DfcfDm1Z.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/7xD44g9T.js" rel="modulepreload">
-		<link href="./_app/immutable/chunks/BZ9K31r9.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/CmL8MbKO.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/C2khVEGj.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/wZzOQ4e0.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BZ9K31r9.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/7xD44g9T.js" rel="modulepreload">
+		<link href="./_app/immutable/chunks/BBdmwl__.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/cmrHcCp3.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/CQr708Sy.js" rel="modulepreload">
 		<link href="./_app/immutable/chunks/BzGWd2Y-.js" rel="modulepreload">
@@ -37,9 +47,9 @@
 		<link href="./_app/immutable/chunks/CUXZa3vW.js" rel="modulepreload">
 		<!--12qhfyh--><link rel="icon" href="./favicon.svg"/> <link rel="manifest" href="./manifest.webmanifest"/> <link rel="apple-touch-icon" href="./icono-180.png"/><!----><!--1iex99z--><!----><title>Mi carnet</title>
 		<link href="./_app/immutable/assets/0.B6fNR8XI.css" rel="stylesheet">
-		<link href="./_app/immutable/assets/Marca.CtghSlhA.css" rel="stylesheet">
-		<link href="./_app/immutable/assets/Boton.CP7x9mds.css" rel="stylesheet">
 		<link href="./_app/immutable/assets/Aviso.DvLmdtE7.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/Boton.CP7x9mds.css" rel="stylesheet">
+		<link href="./_app/immutable/assets/Marca.CtghSlhA.css" rel="stylesheet">
 		<link href="./_app/immutable/assets/Pantalla.CwkhO40X.css" rel="stylesheet">
 		<link href="./_app/immutable/assets/Esqueleto.Bzj9drGl.css" rel="stylesheet">
 		<link href="./_app/immutable/assets/Opcion.CR0EZDo2.css" rel="stylesheet">
@@ -51,17 +61,17 @@
 			
 			<script>
 				{
-					__sveltekit_xw7cje = {
+					__sveltekit_wldun0 = {
 						base: new URL(".", location).pathname.slice(0, -1),
-						version: "1798206011851",
+						version: "1798206865265",
 						assets: "/club-socios-demo"
 					};
 
 					const element = document.currentScript.parentElement;
 
 					import("./_app/immutable/entry/start.Cy5T6TPZ.js").then(async (kit) => {
-						kit.init(__sveltekit_xw7cje);
-						const app = await import("./_app/immutable/entry/app.C6aqbQS3.js");
+						kit.init(__sveltekit_wldun0);
+						const app = await import("./_app/immutable/entry/app.Be4V71WG.js");
 						kit.start(app, element, {
 							node_ids: [0, 3],
 							data: [null,null],

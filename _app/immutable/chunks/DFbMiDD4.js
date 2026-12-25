@@ -1,0 +1,1 @@
+import{n as e}from"./BXmJ7ZU2.js";var t=e.demo;export{t};
