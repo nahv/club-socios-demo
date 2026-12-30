@@ -1,0 +1,1 @@
+import{I as e,R as t,b as n,p as r,rt as i}from"./BrAAKEsB.js";var a=t(`<span class="esqueleto svelte-h5ujd1" aria-hidden="true"></span>`);function o(t,o){let s=r(o,`ancho`,3,`100%`),c=r(o,`alto`,3,`1.25rem`);var l=a();let u;i(()=>u=n(l,``,u,{width:s(),height:c()})),e(t,l)}export{o as t};

@@ -1,0 +1,1 @@
+import{t as e}from"./-YodBxUb.js";import{i as t}from"./CYcu__Ub.js";async function n(){await e.salir(),t.olvidar()}export{n as t};
