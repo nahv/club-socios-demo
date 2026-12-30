@@ -1,1 +1,0 @@
-import{n as e}from"./C4PVv2eL.js";var t=e.demo;export{t};
