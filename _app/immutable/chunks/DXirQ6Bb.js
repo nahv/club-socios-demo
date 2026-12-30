@@ -1,0 +1,1 @@
+function e(e,t){return`https://wa.me/${t?.replace(/\D/g,``)??``}?text=${encodeURIComponent(e)}`}export{e as t};

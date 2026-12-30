@@ -1,1 +1,0 @@
-var e={activo:`Socio activo`,cadete:`Cadete`},t={activo:`Activo`,cadete:`Cadete`};export{t as n,e as t};

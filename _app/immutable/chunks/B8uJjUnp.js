@@ -1,0 +1,1 @@
+var e={activo:`Socio activo`,adherente:`Socio adherente`,honorario:`Socio honorario`,vitalicio:`Socio vitalicio`},t={activo:`Activo`,adherente:`Adherente`,honorario:`Honorario`,vitalicio:`Vitalicio`};export{t as n,e as t};

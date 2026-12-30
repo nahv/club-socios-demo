@@ -1,0 +1,1 @@
+var e={style:`currency`,currency:`ARS`},t=new Intl.NumberFormat(`es-AR`,{...e,maximumFractionDigits:0}),n=new Intl.NumberFormat(`es-AR`,{...e,minimumFractionDigits:2});function r(e){if(!Number.isInteger(e))throw Error(`la plata va en centavos enteros`);return(e%100==0?t:n).format(e/100)}export{r as t};
